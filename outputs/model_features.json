@@ -1,0 +1,45 @@
+{
+  "numeric": [
+    "age",
+    "weight_kg",
+    "height_cm",
+    "day_strain",
+    "wake_ups",
+    "time_to_fall_asleep_min",
+    "hrv",
+    "resting_heart_rate",
+    "respiratory_rate",
+    "skin_temp_deviation",
+    "calories_burned",
+    "workout_completed",
+    "hrv_delta",
+    "rhr_delta"
+  ],
+  "activity_pca": [
+    "activity_duration_min",
+    "activity_strain",
+    "avg_heart_rate",
+    "max_heart_rate",
+    "activity_calories",
+    "hr_zone_1_min",
+    "hr_zone_2_min",
+    "hr_zone_3_min",
+    "hr_zone_4_min",
+    "hr_zone_5_min"
+  ],
+  "sleep_pca": [
+    "sleep_hours",
+    "sleep_efficiency",
+    "light_sleep_hours",
+    "rem_sleep_hours",
+    "deep_sleep_hours"
+  ],
+  "categorical": [
+    "day_of_week",
+    "gender",
+    "fitness_level",
+    "primary_sport",
+    "activity_type",
+    "workout_time_of_day"
+  ]
+}

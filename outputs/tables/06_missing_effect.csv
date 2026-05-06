@@ -1,0 +1,3 @@
+﻿workout_time_missing,count,mean,median,std
+False,54010,66.095,65.3,17.312
+True,45990,63.997,63.5,18.076

@@ -1,0 +1,7 @@
+﻿,day_of_week,gender,fitness_level,primary_sport,activity_type,workout_time_of_day
+day_of_week,1.0,0.0,0.0,0.0,0.063,0.09
+gender,0.0,1.0,0.085,0.136,0.058,0.004
+fitness_level,0.0,0.085,1.0,0.155,0.217,0.204
+primary_sport,0.0,0.136,0.155,1.0,0.441,0.028
+activity_type,0.063,0.058,0.217,0.441,1.0,0.577
+workout_time_of_day,0.09,0.004,0.204,0.028,0.577,1.0

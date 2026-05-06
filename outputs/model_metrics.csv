@@ -1,0 +1,2 @@
+﻿model,n_train,n_test,MAE,RMSE,R2
+LinearRegression,80000,20000,11.0721,13.78,0.3913
